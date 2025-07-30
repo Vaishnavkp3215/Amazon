@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>amazon</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./styles4.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <header class="d-flex">
+        <div class="logo">
+          <a href="https://www.amazon.in/ref=nav_logo">
+            <img
+              src="./img/amazon logo.png"
+              style="height: 54px; width: 98px; margin-left: 15px; padding: 2px"
+            />
+          </a>
+        </div>
+        <div class="location">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-geo-alt-fill"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10m0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6"
+            />
+          </svg>
+          <span>Deliver to Kannur 670663</span><br />
+          <span style="font-size: 15px"><b>update Location</b></span>
+        </div>
+        <div class="search-bar d-flex col-6">
+          <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button">
+              All
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">all categories</a></li>
+              <li><a class="dropdown-item" href="#">Alexa skill</a></li>
+              <li><a class="dropdown-item" href="#">amazon devices</a></li>
+              <li><a class="dropdown-item" href="#">amazon fashion</a></li>
+              <li><a class="dropdown-item" href="#">amazon fresh</a></li>
+              <li><a class="dropdown-item" href="#">amazon fresh meet</a></li>
+              <li><a class="dropdown-item" href="#">amazon pharmacy</a></li>
+              <li><a class="dropdown-item" href="#">amazon appliences</a></li>
+            </ul>
+          </div>
+          <form class="d-flex col-6" role="search">
+            <input
+              class="form-control"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+          </form>
+          <div class="search-logo">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-search"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+              />
+            </svg>
+          </div>
+        </div>
+        <div class="language d-flex">
+          <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button">
+              <img
+                src="data:image/jpeg;base64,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"
+                style="height: 20px; width: 30px"
+              />
+              <span>EN</span>
+            </button>
+            <ul class="dropdown-menu">
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  English-En
+                </label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  Hindi-hi
+                </label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  Tamil-tl
+                </label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  Bengali-bl
+                </label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  Marati-mr
+                </label>
+              </div>
+            </ul>
+          </div>
+        </div>
+        <div class="login d-flex">
+          <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" type="button">
+              <span>hello,sign in</span><br />
+              <span><b>Account List</b></span>
+            </button>
+            <div class="dropdown-menu" style="margin-left: -293px">
+              <div class="sign-in1 d-flex">
+                <button class="btn btn-warning" type="button">sign in</button>
+                <span style="margin-left: 20px; font-size: 13px"
+                  >new customer
+                  <a href="">start here</a>
+                </span>
+              </div>
+              <div class="account-details d-flex">
+                <div class="your-list">
+                  <h3>Your List</h3>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                </div>
+                <div class="your-account">
+                  <h3>Your account</h3>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                  <a href="#">create a wishlist</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="returns">
+            <button class="btn btn-secondary btn-toogle" type="button">
+              <p>Return</p>
+              <br />
+              <h3 style="margin-top: -41px; font-size: 20px; margin-left: 27px">
+                &Orders
+              </h3>
+            </button>
+          </div>
+          <div class="cart">
+            <div class="image">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="50"
+                height="40"
+                fill="currentColor"
+                class="bi bi-cart3"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .49.598l-1 5a.5.5 0 0 1-.465.401l-9.397.472L4.415 11H13a.5.5 0 0 1 0 1H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l.84 4.479 9.144-.459L13.89 4zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"
+                />
+              </svg>
+              <span style="font-size: 20px">cart</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <nav class="navbar" style="background-color: rgb(92, 99, 93)">
+        <div class="container-fluid" style="background-color: rgb(92, 99, 93)">
+          <!-- <a class="navbar-brand" href="#">Offcanvas navbar</a> -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+            <span>all</span>
+          </button>
+          <div
+            class="offcanvas offcanvas-start"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <h5
+                class="offcanvas-title"
+                id="offcanvasNavbarLabel"
+                style="background-color: rgb(106, 121, 109)"
+              >
+                Hello login
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <h3>Trending</h3>
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >Best Sellers</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#"
+                    >new releases</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#">Movers &Shakers</a>
+                  <hr class="item-divider" />
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+
+          <ul
+            class="nav-tab d-flex"
+            style="list-style-type: none; gap: 9px; font-size: 15px"
+          >
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >fresh Meat</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >MX Player</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Sell</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >best seller</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Today's deals</a
+              >
+            </li>
+            <li class="nav-item dropdown" style="color: white">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Prime
+              </a>
+              <ul class="dropdown-menu">
+                <img
+                  src="https://m.media-amazon.com/images/G/31/prime/NavFlyout/TryPrime/2018/Apr/IN-Prime-PIN-TryPrime-MultiBen-Apr18-400x400._CB612889281_.jpg"
+                />
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Mobiles</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Costomer service</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >New Releases</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Electronics</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >fashion</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Amazon Pay</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Home &Kitchen</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Computers</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Books</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link"
+                aria-current="page"
+                href="#"
+                style="text-decoration: none; color: white"
+                >Car &Motor bikes</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+      <div class="header2 d-flex">
+        <div class="cont1">
+          1-24 of over 4,000 result for
+          <b style="color: brown">"Watter bottle 1 litre"</b>
+        </div>
+        <div class="dropdown1">
+          <button
+            class="btn btn-light btn-sm dropdown-toggle"
+            type="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Sort by:Featured
+          </button>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item active" href="#">Featured</a></li>
+            <li><a class="dropdown-item" href="#">price:low to high</a></li>
+            <li><a class="dropdown-item" href="#">price:high to low</a></li>
+            <li><a class="dropdown-item" href="#">Avg costomer review</a></li>
+            <li><a class="dropdown-item" href="#">Newest Arrivals</a></li>
+            <li><a class="dropdown-item" href="#">Best seller</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="containers d-flex">
+        <div class="nav-cont">
+          <div class="sidebar">
+            <!-- Sidebar -->
+  
+            <div class="p-3" style="width: 250px; min-height: 100vh">
+              <div class="mb-4">
+                <h6 class="fw-bold">Material</h6>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="laptops"
+                    id="cat1"
+                  />
+                  <label class="form-check-label" for="cat1">Aluminium</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >Borosilicate glass</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="accessories"
+                    id="cat3"
+                  />
+                  <label class="form-check-label" for="cat3">Copper</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="accessories"
+                    id="cat3"
+                  />
+                  <label class="form-check-label" for="cat3">Glass</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="accessories"
+                    id="cat3"
+                  />
+                  <label class="form-check-label" for="cat3">Plastic</label>
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="accessories"
+                    id="cat3"
+                  />
+                  <label class="form-check-label" for="cat3"
+                    >stainless steel</label
+                  >
+                </div>
+              </div>
+              <h5><b>customer review</b></h5>
+              <ul class="list-unstyled">
+                <!-- Ratings from 5 to 1 -->
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-dark rating-filter text-decoration-none"
+                    data-rating="5"
+                  >
+                    ★★★★★ & Up</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-dark rating-filter text-decoration-none"
+                    data-rating="4"
+                  >
+                    ★★★★☆ & Up</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-dark rating-filter text-decoration-none"
+                    data-rating="3"
+                  >
+                    ★★★☆☆ & Up</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-dark rating-filter text-decoration-none"
+                    data-rating="2"
+                  >
+                    ★★☆☆☆ & Up</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="text-dark rating-filter text-decoration-none"
+                    data-rating="1"
+                  >
+                    ★☆☆☆☆ & Up</a
+                  >
+                </li>
+              </ul>
+              <div class="mb-4">
+                <h6 class="fw-bold">Number of pieces</h6>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="laptops"
+                    id="cat1"
+                  />
+                  <a href="#"
+                    ><label class="form-check-label" for="cat1">1</label></a
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="laptops"
+                    id="cat1"
+                  />
+                  <a href="#"
+                    ><label class="form-check-label" for="cat1">2</label></a
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="laptops"
+                    id="cat1"
+                  />
+                  <a href="#"
+                    ><label class="form-check-label" for="cat1">3</label></a
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="laptops"
+                    id="cat1"
+                  />
+                  <a href="#"
+                    ><label class="form-check-label" for="cat1">4</label></a
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="laptops"
+                    id="cat1"
+                  />
+                  <a href="#"
+                    ><label class="form-check-label" for="cat1">5-8</label></a
+                  >
+                </div>
+              </div>
+              <!-- form-range -->
+              <label for="priceRange" class="form-label"
+                >Max Price: ₹<span id="priceValue">68 to 12900</span></label
+              >
+              <input
+                type="range"
+                class="form-range"
+                min="68"
+                max="500"
+                step="50"
+                id="priceRange"
+              /><br>
+              <div class="d-flex flex-column">
+                <b>deals and discounts</b>
+                <a href="" style="text-decoration: none; color: black;">All Discounts</a>
+                <a href="" style="text-decoration: none; color: black;">Today's Deals</a>
+              </div><br>
+              <div class="d-flex flex-column">
+                <b>Kitchen Tpo Brands</b>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >Top Brands</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >Made for amazon</label
+                  >
+                </div>
+              </div><br>
+              <div class="d-flex flex-column">
+                <b> Brands</b>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >Milton</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >PEXPO</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >CELLO</label
+                  >
+                </div>
+                <div class="form-check">
+                  <input
+                    class="form-check-input"
+                    type="checkbox"
+                    value="mobiles"
+                    id="cat2"
+                  />
+                  <label class="form-check-label" for="cat2"
+                    >SOLARA</label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="main">
+          <div class="main1">
+            <div class="adv d-flex">
+              <div class="sample-image">
+                <img src="https://m.media-amazon.com/images/S/al-eu-726f4d26-7fdb/52531edb-ab19-45d5-8b53-a44a46dc648b._CR0,0,400,400_AC_SX260_SY120_CB1169409_QL70_.png" style="height: 47px; width: 90px;" >
+              </div>
+            </div>
+            <div class="text" style="font-size: large;">
+              <b>for the healthy you</b><br>
+              <a href="" style="text-decoration: none; font-size: small;">save up to 55% on PEXPO</a>
+            </div>
+          </div>
+          <div class="product1">
+            <div class="prod1">
+              <div class="img">
+                <img src="https://m.media-amazon.com/images/I/51k3-cCpxSL._AC_SR230,210_CB1169409_QL70_.jpg" style="height: 160px; width: 180px;">
+              </div>
+              <div class="pricetab">
+                <button type="button" class="btn btn-danger"><b>limited time deal</b></button>
+                <div class="rate">
+                  <span style="margin-left: 10px;"><b>₹869</b></span>
+                  <p><strike style="margin-left: 10px;">₹2,999</strike>(70% off)</p>
+                </div>
+              </div>
+            </div>
+            <div class="product2">
+              <div class="img">
+                <img src="https://m.media-amazon.com/images/I/81FUsqc7q7L._AC_SR230,210_CB1169409_QL70_.jpg" style="height: 160px; width: 180px;">
+              </div>
+              <div class="rate">
+                <span style="margin-left: 10px;"><b>₹899</b></span>
+              </div>
+            </div>
+            <div class="product2">
+              <div class="img">
+                <img src="https://m.media-amazon.com/images/I/61HfSb0Re9L._AC_SR230,210_CB1169409_QL70_.jpg" style="height: 160px; width: 180px;">
+              </div>
+              <div class="rate">
+                <span style="margin-left: 10px;"><b>₹869</b></span>
+              </div>
+            </div>
+          </div>
+          <div class="show d-flex">
+            Showing products with fast delivery
+            <a href="">see all product,across price range</a>
+          </div>
+          <div class="results">
+            <span style="font-size: 20px;"><b>Results</b></span> 
+            <p>Check each product page for other buying options. Price and other details may vary based on product size and colour.</p>
+          </div>
+          <div class="displayProduct d-flex">
+            <div class=" card product-card">
+              <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/71+6TZsqLGL._AC_UL480_FMwebp_QL65_.jpg" style="height: 200px; width: 200px;" >
+              </div>
+              <a href="">+20 other colors/patterns</a>
+              <div class="description">
+                <p>SOLARA sipper watter bottle<br> 1 Litre leakproof BPA-Free &<br>durable trittan ,Watter bottle <br>for adult,gym,kids,school ...</p>
+              </div>
+              <div class="rating-stars mb-3">
+                ★★★★☆
+              </div>
+              <div class="price">
+                <p><b style="font-size: 15px;">₹699</b> M.R.P:<strike>₹1,499</strike>(50% off)</p>
+              </div>
+              <button class="btn btn-add-to-cart w-100">Add to Cart</button>
+            </div>
+            <div class=" card product-card">
+              <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/619YJiEJVxL._AC_UL480_FMwebp_QL65_.jpg" style="height: 200px; width: 106px; margin-left: 55px;" >
+              </div>
+              <a href="">+22 other colors/patterns</a>
+              <div class="description">
+                <p>pexpo chromo 1000 pro<br> stainless steel sports fridge<br>watterbottle with sipper <br>steel cap 950ml military ...</p>
+              </div>
+              <div class="rating-stars mb-3">
+                ★★★★☆
+              </div>
+              <div class="price">
+                <p><b style="font-size: 15px;">₹342</b> M.R.P:<strike>₹549</strike>(50% off)</p>
+              </div>
+              <button class="btn btn-add-to-cart w-100">Add to Cart</button>
+            </div>
+            <div class=" card product-card">
+              <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/314gMTplibL._AC_UL480_FMwebp_QL65_.jpg" style="height: 200px; width: 78px; margin-left: 80px;" >
+              </div>
+              <a href="">+20 other colors/patterns</a>
+              <div class="description">
+                <p>SOLARA sipper watter bottle<br> 1 Litre leakproof BPA-Free &<br>durable trittan ,Watter bottle <br>for adult,gym,kids,school ...</p>
+              </div>
+              <div class="rating-stars mb-3">
+                ★★★★☆
+              </div>
+              <div class="price">
+                <p><b style="font-size: 15px;">₹499</b> M.R.P:<strike>₹1,499</strike>(50% off)</p>
+              </div>
+              <button class="btn btn-add-to-cart w-100">Add to Cart</button>
+            </div>
+            <div class=" card product-card">
+              <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/41HiuXmUQYL._AC_UL480_FMwebp_QL65_.jpg" style="height: 200px; width: 175px; margin-left: 33px;" >
+              </div>
+              <a href="">+44 other colors/patterns</a>
+              <div class="description">
+                <p>PEXPO craft 1000 pro ISI<br> certified stainless steel<br>sports fridge watter bottle <br>with zipper cap 950ml ...</p>
+              </div>
+              <div class="rating-stars mb-3">
+                ★★★★☆
+              </div>
+              <div class="price">
+                <p><b style="font-size: 15px;">₹289</b> M.R.P:<strike>₹549</strike>(50% off)</p>
+              </div>
+              <button class="btn btn-add-to-cart w-100">Add to Cart</button>
+            </div>
+            <div class=" card product-card">
+              <div class="product-image">
+                <img src="https://m.media-amazon.com/images/I/51HrJO56iFL._AC_UL480_FMwebp_QL65_.jpg" style="height: 200px; width: 75px; margin-left: 80px;" >
+              </div>
+              <a href="">+2 other colors/patterns</a>
+              <div class="description">
+                <p>MILTON comet 1000 single<br> wall stainless steel watter<br>bottle 1000ml for school <br>office ,home ,gym ...</p>
+              </div>
+              <div class="rating-stars mb-3">
+                ★★★★☆
+              </div>
+              <div class="price">
+                <p><b style="font-size: 15px;">₹699</b> M.R.P:<strike>₹1,499</strike>(50% off)</p>
+              </div>
+              <button class="btn btn-add-to-cart w-100">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous">
+    </script>
+  </body>
+</html>
